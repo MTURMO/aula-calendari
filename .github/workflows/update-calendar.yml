@@ -1,10 +1,10 @@
 name: Actualitzar calendari AULA
 
 on:
-  schedule:
+  #schedule:
     # Miércoles (3) y jueves (4), a las 08:00 y 18:00 UTC
     # (= 10:00/20:00 en verano y 09:00/19:00 en invierno, hora de Barcelona)
-    - cron: "0 8,18 * * 3,4"
+   # - cron: "0 8,18 * * 3,4"
   workflow_dispatch:   # botón "Run workflow" para lanzarlo a mano
 
 permissions:
